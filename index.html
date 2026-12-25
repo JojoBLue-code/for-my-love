@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For Akua</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Kalam&family=Yeseva+One&display=swap">
+<style>
+:root{color-scheme:light;--night:#15161a;--red:#b80f2e;--deep:#7d0820;--white:#fff;--ink:#1b1b20;--gold:#e9c27a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--night);color:var(--white);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Yeseva One",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,5.4vw,50px)}p{margin:0}img,video,svg{display:block;max-width:100%}
+section{padding:clamp(56px,9vw,112px) max(6vw,20px)}
+.in{max-width:1080px;margin:auto}
+button{font:600 16px/1 Figtree,system-ui,sans-serif;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ch" viewBox="0 0 100 110"><path d="M30 74C32 46 44 24 62 10M72 80C74 52 70 28 62 10" fill="none" stroke="#2c4a2e" stroke-width="4" stroke-linecap="round"/><path d="M62 10C74-2 90 2 98 12 86 22 72 20 62 10Z" fill="#3f7043"/><circle cx="28" cy="82" r="20" fill="#d3183c"/><circle cx="72" cy="88" r="20" fill="#d3183c"/><path d="M12 94A20 20 0 0 0 47 88 24 24 0 0 1 12 94ZM56 100A20 20 0 0 0 91 94 24 24 0 0 1 56 100Z" fill="#8d0a26"/><path d="M17 77Q20 69 28 68M61 83Q64 75 72 74" fill="none" stroke="#ffb9c5" stroke-width="4" stroke-linecap="round"/></symbol></svg>
+
+<style>
+.hero{padding:0;min-height:100svh;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;background:linear-gradient(90deg,#15161a00 40%,#15161a),repeating-linear-gradient(112deg,#17181c 0,#2b2d33 46px,#3a3c43 62px,#1b1c21 84px,#121317 130px)}
+.hero>div{padding:48px 5vw 48px max(6vw,20px)}
+.hero h1{font-size:clamp(46px,8.4vw,104px);line-height:1}
+.hero p{margin:22px 0 28px;font-size:clamp(17px,2vw,21px);max-width:27ch}
+.hero .c{width:clamp(76px,10vw,120px);margin-bottom:18px;transform-origin:60% 0;animation:sw 4s ease-in-out infinite}
+@keyframes sw{0%,100%{rotate:-5deg}50%{rotate:6deg}}
+.vid{justify-self:center;padding:0!important;margin:32px 5vw 32px 0;height:min(86svh,820px);aspect-ratio:464/848;max-width:100%;background:#000;border:10px solid #fff;rotate:2deg;box-shadow:0 0 0 1px #0003,18px 22px 0 #0007}
+.vid video{width:100%;height:100%;object-fit:cover}
+#go{display:inline-block;font-weight:600;text-decoration:none;padding:12px 26px;border-radius:99px;background:var(--red);color:#fff}#go:hover{background:#d3183c}
+@media(max-width:640px){.hero{display:block;position:relative;height:100svh;min-height:560px;overflow:hidden}
+.vid{position:absolute;inset:-13svh 0 auto;height:100%;width:100%;aspect-ratio:auto;margin:0;border:0;rotate:0deg;box-shadow:none}.vid video{object-position:50% 20%}
+.hero>.t{position:absolute;inset:auto 0 0;padding:150px 20px 30px;background:linear-gradient(#15161a00,#15161ae6 45%,#15161a)}
+.hero .c{display:none}.hero p{margin:12px 0 18px}}
+</style>
+<section class="hero"><div class="vid"><video id="v" src="us.mp4" poster="both.jpg" autoplay muted loop playsinline aria-label="The two of us smiling at the camera while Akua pulls faces"></video></div>
+<div class="t"><svg class="c" viewBox="0 0 100 110" aria-hidden="true"><use href="#ch"/></svg><h1>Akua, this is for you</h1><p>Some things I should say more often, and one thing I should have said sooner.</p><a id="go" href="#six">Start here</a></div></section>
+
+<style>
+.strip{background:var(--red)}.strip p{margin-top:14px;max-width:50ch;font-size:18px}
+.ph{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,1.8vw,22px);margin-top:44px}
+figure{margin:0;background:#fff;color:var(--ink);padding:9px 9px 14px;box-shadow:7px 9px 0 var(--deep);transition:transform .25s}
+figure:nth-child(odd){rotate:-2deg}figure:nth-child(even){rotate:1.6deg;translate:0 16px}figure:hover{transform:scale(1.05)}
+figure img{width:100%;aspect-ratio:4/5;object-fit:cover}figcaption{font:17px/1.25 Kalam,cursive;margin-top:11px;text-align:center}
+@media(max-width:760px){.ph{grid-template-columns:repeat(6,minmax(0,1fr))}figure{grid-column:span 3}figure:first-child{grid-column:1/-1}figure:first-child img{aspect-ratio:1;object-position:50% 25%}}
+</style>
+<section class="strip" id="six"><div class="in"><h2>My favourite six seconds</h2><p>I pressed record for a video of the two of us. Then I watched it back, and I only looked at you.</p>
+<div class="ph"><figure><img src="smile.jpg" alt="Akua smiling widely"><figcaption>That smile</figcaption></figure><figure><img src="face.jpg" alt="Akua pulling a surprised face"><figcaption>Two seconds later</figcaption></figure><figure><img src="pout.jpg" alt="Akua pouting at the camera"><figcaption>The pout</figcaption></figure><figure><img src="hand.jpg" alt="Akua posing with her hand above her head"><figcaption>Full model mode</figcaption></figure><figure><img src="soft.jpg" alt="Akua with a small, soft smile"><figcaption>And then this look</figcaption></figure></div></div></section>
+
+<style>
+.pick{background:#fff;color:var(--ink)}.pick .in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 5vw;align-items:center}
+.pick header{grid-column:1/-1}.pick header p{margin-top:12px;font-size:18px}
+#br{width:100%;overflow:visible}#br g[role]{cursor:pointer;outline:0}#br .s{transition:transform .35s,opacity .35s;transform-box:fill-box;transform-origin:50% 0}
+#br g[role]:hover .s{transform:rotate(5deg)}#br g[role]:focus-visible rect{stroke:var(--red);stroke-width:3}
+#br g.got .s{opacity:.28}#br g.on .s{opacity:1;transform:scale(1.16)}
+#note{background:var(--red);color:#fff;padding:clamp(24px,3.4vw,38px);min-height:270px;display:flex;flex-direction:column;justify-content:center;box-shadow:9px 11px 0 #f4c3cc}
+#note h3{font:400 clamp(25px,3vw,33px)/1.12 "Yeseva One",Georgia,serif;margin:0 0 12px}#note small{margin-top:20px;font-size:15px}
+@media(max-width:760px){.pick .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="pick"><div class="in"><header><h2>Pick a cherry</h2><p>There are six pairs on the branch. Each one is something I value about you.</p></header>
+<svg id="br" viewBox="0 0 720 400" role="group" aria-label="Cherry branch with six notes"><path d="M0 62C130 22 230 84 370 52S610 28 716 74" fill="none" stroke="#4a2f27" stroke-width="15" stroke-linecap="round"/><path d="M0 57C130 17 230 79 370 47S610 23 716 69" fill="none" stroke="#7a5344" stroke-width="4" stroke-linecap="round"/><path d="M150 45C170 0 215-4 238 6 226 40 188 52 150 45ZM440 40C450 2 492-10 520-2 512 28 476 46 440 40ZM652 48C664 14 694 8 716 14 710 42 684 54 652 48Z" fill="#3f7043"/><g id="cs"></g></svg>
+<div id="note" aria-live="polite"></div></div></section>
+
+<style>
+.let{background:repeating-linear-gradient(112deg,#17181c 0,#24262b 46px,#2f3137 62px,#1b1c21 84px,#121317 130px);text-align:center}
+.let header p{margin:14px auto 36px;max-width:44ch;font-size:18px}
+#env{border:0;background:none;padding:0;width:min(460px,100%);color:#fff;transition:transform .25s}#env:hover{transform:translateY(-6px) rotate(-1deg)}#env span{display:block;margin-top:22px;font-size:18px}
+#paper{max-width:680px;margin:auto;background:#fffdfb;color:var(--ink);text-align:left;padding:clamp(30px,7vw,68px) clamp(22px,6.5vw,64px);font:clamp(18px,2.3vw,20px)/1.7 Kalam,cursive;box-shadow:12px 14px 0 #0008;animation:un .7s ease-out;transform-origin:50% 0}
+#paper p+p{margin-top:1.05em}#paper .hi{font-size:1.45em}#paper svg{width:64px;margin:26px 0 0 auto}#paper:focus{outline:0}
+@keyframes un{from{transform:perspective(900px) rotateX(-60deg);opacity:0}}
+[hidden]{display:none!important}
+</style>
+<section class="let"><div class="in"><header><h2>The letter I owe you</h2><p id="hint">Open it whenever you're ready. There's no rush.</p></header>
+<button id="env"><svg viewBox="0 0 460 290" aria-hidden="true"><rect width="460" height="290" rx="6" fill="#fff"/><path d="M0 290 190 135H270L460 290Z" fill="#f1e9e8"/><path d="M0 4 215 172Q230 183 245 172L460 4V0H0Z" fill="#dccfce"/><path d="M0 0H460L245 160Q230 171 215 160Z" fill="#fffafa"/><circle cx="230" cy="158" r="46" fill="#b80f2e"/><circle cx="230" cy="158" r="37" fill="#fff"/><use href="#ch" x="204" y="127" width="54" height="59"/><text x="36" y="262" font-family="Kalam,cursive" font-size="30" fill="#1b1b20">Akua</text></svg><span>Open the letter</span></button>
+<article id="paper" tabindex="-1" hidden>
+<p class="hi">Akua,</p>
+<p>I'm sorry.</p>
+<p>I haven't treated you the way you deserve. I've hurt you, and that is on me. It wasn't because of anything you did, and I'm not going to explain it away.</p>
+<p>You gave me your time, your patience and your heart, and there were times I was careless with them. I'm sorry for how I treated you. I'm sorry for the times you had to carry that hurt while I acted like it was nothing. It wasn't nothing.</p>
+<p>You should never have to wonder whether you matter to me. You do. If I made you doubt that, then I got it badly wrong.</p>
+<p>I want to treat you well, and I know a letter can't prove that. Only the way I act from here can. So I'm not asking you to take my word for it, and I'm not asking you to forgive me today. If there's something you need to tell me, I want to hear it, and I'll listen.</p>
+<p>Thank you for being you, even on the days I didn't say it.</p>
+<p>With all my love,<br>JojoBlue 😁❤️</p>
+<svg viewBox="0 0 100 110" aria-hidden="true"><use href="#ch"/></svg></article></div></section>
+
+<style>
+.vow{background:var(--red)}.vow .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px 7vw;align-items:center}
+.vow ul{list-style:none;margin:30px 0 0;padding:0}.vow li{padding:19px 0;border-top:2px dashed #ffffff73;font-size:18px}.vow b{display:block;font:400 25px/1.2 "Yeseva One",Georgia,serif;margin-bottom:4px}
+.vow img{width:100%;max-width:380px;justify-self:center;border:10px solid #fff;rotate:2deg;box-shadow:12px 14px 0 var(--deep)}
+footer{background:#fff;color:var(--ink);text-align:center;padding:64px 20px 72px}footer svg{width:92px;margin:0 auto 18px}footer p{font:400 clamp(27px,4.6vw,42px)/1.15 "Yeseva One",Georgia,serif;text-wrap:balance}
+@media(max-width:700px){.vow .in{grid-template-columns:minmax(0,1fr)}.vow img{max-width:290px}}
+</style>
+<section class="vow"><div class="in"><div><h2>What I'm going to do about it</h2><ul>
+<li><b>Listen first</b>When you tell me something hurt, I'll hear you out before I defend myself.</li>
+<li><b>Speak to you with respect</b>On the bad days too, and especially when we disagree.</li>
+<li><b>Own it early</b>When I'm wrong I'll say so, without waiting for you to bring it up.</li>
+<li><b>Show you, often</b>You shouldn't need a website to know you're appreciated.</li></ul></div>
+<img src="both.jpg" alt="The two of us smiling together"></div></section>
+<footer><svg viewBox="0 0 100 110" aria-hidden="true"><use href="#ch"/></svg><p>Two cherries, one stem.<br>I love you, Akua.</p></footer>
+
+<style>
+#mus{position:fixed;z-index:9;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));min-height:48px;padding:0 20px 0 16px;display:flex;align-items:center;gap:10px;border:2px solid var(--red);border-radius:99px;background:#fff;color:var(--ink)}#mus svg{width:18px;fill:var(--red)}
+</style>
+<audio id="song" src="song.mp3" loop preload="auto"></audio>
+<button id="mus"><svg viewBox="0 0 20 20" aria-hidden="true"><path id="ico" d="M4 2 18 10 4 18Z"/></svg><span id="mt">Play music</span></button>
+<script>{
+const $=i=>document.getElementById(i),v=$('v');
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){v.autoplay=false;v.pause()}
+const a=$('song'),ui=()=>{$('mt').textContent=a.paused?'Play music':'Pause music';$('ico').setAttribute('d',a.paused?'M4 2 18 10 4 18Z':'M3 2H8V18H3ZM12 2H17V18H12Z')};
+const play=()=>a.play().catch(ui);let back=false;
+a.onplay=a.onpause=ui;$('go').addEventListener('click',play);$('mus').onclick=()=>a.paused?play():a.pause();
+document.addEventListener('visibilitychange',()=>{if(document.hidden){back=!a.paused;a.pause()}else if(back)play()});
+const N=[['Your smile','It reaches your whole face. When you smile like that, I forget what I was worried about.'],
+['How silly you are','You can go from a perfect smile to a ridiculous face in one second. Please never grow out of it.'],
+['Your patience','You have given me more of it than I earned. I see that now, and I don\'t take it lightly.'],
+['The way you lean in','In the video you\'re right there at my shoulder. That is my favourite place for you to be.'],
+['Your confidence','Hand up, chin up, posing like the camera was made for you. I love watching you be fully yourself.'],
+['Simply having you','Ordinary moments are better with you in them. Six seconds in front of a curtain, and I keep replaying it.']];
+const P=[[8,60],[124,150],[242,64],[358,170],[474,56],[590,140]],got=new Set();
+$('cs').innerHTML=P.map(([x,y],i)=>`<g role="button" tabindex="0" data-i="${i}" aria-label="Cherry ${i+1}: ${N[i][0]}"><rect x="${x}" y="50" width="114" height="${y+80}" rx="12" fill="transparent"/><g class="s"><path d="M${x+68} 52V${y+14}" stroke="#2c4a2e" stroke-width="5"/><use href="#ch" x="${x}" y="${y}" width="112" height="123"/></g></g>`).join('');
+const show=i=>{got.add(i);document.querySelectorAll('#cs>g').forEach((g,k)=>{g.classList.toggle('got',got.has(k));g.classList.toggle('on',k===i)});
+const left=6-got.size;$('note').innerHTML=`<h3>${N[i][0]}</h3><p>${N[i][1]}</p><small>${left?left+(left>1?' pairs':' pair')+' left to pick':'That\'s all six, and I still haven\'t run out of reasons.'}</small>`};
+$('cs').onclick=e=>{const g=e.target.closest('[data-i]');if(g)show(+g.dataset.i)};
+$('cs').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(+e.target.dataset.i)}};
+show(0);
+$('env').onclick=()=>{$('env').hidden=true;$('hint').hidden=true;$('paper').hidden=false;$('paper').style.marginTop='36px';$('paper').focus({preventScroll:true})};
+}</script></body></html>
